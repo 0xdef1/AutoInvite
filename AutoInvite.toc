@@ -1,0 +1,16 @@
+## Interface: 11505
+## Title: AutoInvite
+## Author: Mocktail
+## X-License: All Rights Reserved
+## X-Category: Guild
+## Version: 0.0.1
+
+## DefaultState: enabled
+
+Libs\Encryption\pickle.lua
+Libs\Encryption\sha256.lua
+Libs\Encryption\base64.lua
+
+embeds.xml
+
+AutoInvite.lua
